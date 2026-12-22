@@ -16,13 +16,13 @@ export function renderCart(articles){
     cartList.replaceChildren();
 
     for(const [id, quantity] of cart ){
-        const article = articles.find(item) => item.id === id);
+        const article = articles.find((item) => item.id === id);
         if(!article){
             cart.delete(id);
             continue;
         }
         const sum = article.price * quantity;
-        total+ =sum;
+        total += sum;
 
         const row = document.createElement('li');
         row.className = 'd-flex justify-content-between gap-3 py-1';
@@ -41,10 +41,17 @@ export function renderCart(articles){
         cartList.append(empty);
 
     }
-    export function setupCart(getArticles){
+    cartTotal.textContent = `${total.toLocaleString('sv-SE')} kr`;
+    clearButton.ariaDisabled = cart.size === 0;
+}
+
+      export function setupCart(getArticles){
         clearButton.addEventListener('click', () => {
             cart.clear();
             renderCart(getArticles());
         });
-        }
     }
+    
+
+        
+    
