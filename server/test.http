@@ -1,0 +1,40 @@
+
+### Hämta alla artiklar
+GET http://localhost:3000/articles
+
+
+### Hämta en artikel
+GET http://localhost:3000/articles/1
+
+
+### Skapa en artikel
+POST http://localhost:3000/articles
+Content-Type: application/json
+
+{
+    "name": "Lägga upp kjol",
+    "category": "Ändring",
+    "price": 200,
+    "days": 3,
+    "color": "Svart",
+    "image": "",
+    "description": "Kjolen kortas upp."
+}
+
+### Uppdatera en artikel
+PUT http://localhost:3000/articles
+Content-Type: application/json
+
+{
+    "id": 1,
+    "name": "Sy gardiner",
+    "category": "Sömnad",
+    "price": 750,
+    "days": 10,
+    "color": "Vit",
+    "image": "",
+    "description": "Gardiner sys efter mått."
+}
+
+### Ta bort en artikel
+DELETE http://localhost:3000/articles/1
