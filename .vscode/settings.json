@@ -1,8 +1,9 @@
 {
-    "liveServer.settings.ignoreFiles": [
-        ".vscode/**",
-        "server/**",
-        "**/*.db",
-        "**/*db-jounal"
-    ]
+  "liveServer.settings.ignoreFiles": [
+    ".vscode/**",
+    "server/**",
+    "**/*.db",
+    "**/*db-jounal"
+  ],
+  "liveServer.settings.port": 5501
 }
