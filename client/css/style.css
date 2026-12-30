@@ -173,6 +173,26 @@ button:hover {
     background-color: #4e3b2e;
 }
 
+.btn-primary {
+    background-color: #705642;
+    border-color: #705642;
+}
+
+.btn-primary:hover {
+    background-color: #4e3b2e;
+    border-color: #4e3b2e;
+}
+
+.btn-secondary {
+    background-color: #74675b;
+    border-color: #74675b;
+}
+
+.btn-secondary:hover {
+    background-color: #594638;
+    border-color: #594638;
+}
+
 /* Formulär */
 
 form {
