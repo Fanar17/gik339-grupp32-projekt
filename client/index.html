@@ -18,15 +18,15 @@
 <body>
 
     <!-- Header och navigation -->
-    <header>
-        <nav class="container">
-            <h1>Skrädderiet</h1>
-            <a href="#tjanster">Våra tjänster</a>
-        </nav>
-    </header>
+    <header class="bg-white border-bottom py-3">
+    <nav class="container d-flex justify-content-between align-items-center">
+        <h1>Skrädderiet</h1>
+        <a href="#tjanster">Våra tjänster</a>
+    </nav>
+</header>
 
     <!-- Introduktion -->
-    <section class="hero">
+  <section class="hero py-5 text-center">
         <div class="container">
             <h2>Ge dina kläder nytt liv</h2>
 
@@ -47,15 +47,16 @@
         </p>
 
         <!-- Sökfält och filter -->
-        <div class="search-section">
+        <div class="search-section d-flex flex-wrap gap-3">
 
-            <input
-                type="text"
-                id="searchInput"
-                placeholder="Sök efter en tjänst..."
-            >
+     <input
+        type="text"
+        id="searchInput"
+        class="form-control flex-grow-1"
+        placeholder="Sök efter en tjänst..."
+     >
 
-            <select id="categoryFilter">
+           <select id="categoryFilter" class="form-select flex-grow-1">
                 <option value="">Alla kategorier</option>
                 <option value="Lagning">Lagning</option>
                 <option value="Ändring">Ändring</option>
@@ -77,15 +78,15 @@
 
         <h2>Lägg till eller ändra tjänst</h2>
 
-        <form id="articleForm">
+        <form id="articleForm" class="card shadow-sm p-4">
 
             <input type="hidden" id="articleId">
 
             <label for="name">Namn</label>
-            <input type="text" id="name" required>
+           <input type="text" id="name" class="form-control" required>
 
             <label for="category">Kategori</label>
-            <select id="category" required>
+           <select id="category" class="form-select" required>
                 <option value="">Välj kategori</option>
                 <option value="Lagning">Lagning</option>
                 <option value="Ändring">Ändring</option>
@@ -94,13 +95,13 @@
             </select>
 
             <label for="price">Pris (kr)</label>
-            <input type="number" id="price" min="0" required>
+            <input type="number" id="price" class="form-control" min="0" required>
 
             <label for="days">Leveranstid (dagar)</label>
-            <input type="number" id="days" min="0" required>
+            <input type="number" id="days" class="form-control" min="0" required>
 
             <label for="color">Färg</label>
-            <select id="color" required>
+          <select id="color" class="form-select" required>
                 <option value="">Välj färg</option>
                 <option value="vit">Vit</option>
                 <option value="grafit">Grafit</option>
@@ -110,21 +111,22 @@
             </select>
 
             <label for="image">Bildadress</label>
-            <input type="url" id="image">
+    <input type="url" id="image" class="form-control">
+          
 
             <label for="description">Beskrivning</label>
-            <textarea id="description" rows="3" required></textarea>
+            <textarea id="description" class="form-control" rows="3" required></textarea>
 
-            <button type="submit">Spara tjänst</button>
+       <button type="submit" class="btn btn-primary">Spara tjänst</button>
 
-            <button type="reset">Rensa formulär</button>
+           <button type="reset" class="btn btn-secondary">Rensa formulär</button>
 
         </form>
 
     </section>
 
     <!-- Kundvagn -->
-    <section class="container cart">
+<section class="container cart card shadow-sm p-4">
 
         <h2>Kundvagn</h2>
 
@@ -137,9 +139,9 @@
             <span id="carTotal">0 kr</span>
         </p>
 
-        <button id="clearCart" type="button">
-            Töm kundvagn
-        </button>
+       <button id="clearCart" type="button" class="btn btn-secondary">
+           Töm kundvagn
+       </button>
 
     </section>
 
