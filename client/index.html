@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Skrädderiet</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Egen CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header och navigation -->
+    <header>
+        <nav class="container">
+            <h1>Skrädderiet</h1>
+            <a href="#tjanster">Våra tjänster</a>
+        </nav>
+    </header>
+
+    <!-- Introduktion -->
+    <section class="hero">
+        <div class="container">
+            <h2>Ge dina kläder nytt liv</h2>
+
+            <p>
+                Vi hjälper dig med lagning, ändringar och sömnad.
+                Kvalitet och omtanke i varje detalj.
+            </p>
+        </div>
+    </section>
+
+    <!-- Lista med tjänster -->
+    <main class="container" id="tjanster">
+
+        <h2>Våra tjänster</h2>
+
+        <p>
+            Här hittar du våra skrädderitjänster och aktuella priser.
+        </p>
+
+        <!-- Sökfält och filter -->
+        <div class="search-section">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Sök efter en tjänst..."
+            >
+
+            <select id="categoryFilter">
+                <option value="">Alla kategorier</option>
+                <option value="Lagning">Lagning</option>
+                <option value="Ändring">Ändring</option>
+                <option value="Kemtvätt">Kemtvätt</option>
+                <option value="Sömnad">Sömnad</option>
+            </select>
+
+        </div>
+
+        <!-- Artiklarna hämtas från backend -->
+        <div id="articlesList" class="articles">
+            <p>Artiklarna hämtas från servern...</p>
+        </div>
+
+    </main>
+
+    <!-- Formulär -->
+    <section class="container">
+
+        <h2>Lägg till eller ändra tjänst</h2>
+
+        <form id="articleForm">
+
+            <input type="hidden" id="articleId">
+
+            <label for="name">Namn</label>
+            <input type="text" id="name" required>
+
+            <label for="category">Kategori</label>
+            <select id="category" required>
+                <option value="">Välj kategori</option>
+                <option value="Lagning">Lagning</option>
+                <option value="Ändring">Ändring</option>
+                <option value="Kemtvätt">Kemtvätt</option>
+                <option value="Sömnad">Sömnad</option>
+            </select>
+
+            <label for="price">Pris (kr)</label>
+            <input type="number" id="price" min="0" required>
+
+            <label for="days">Leveranstid (dagar)</label>
+            <input type="number" id="days" min="0" required>
+
+            <label for="color">Färg</label>
+            <select id="color" required>
+                <option value="">Välj färg</option>
+                <option value="vit">Vit</option>
+                <option value="grafit">Grafit</option>
+                <option value="sten">Sten</option>
+                <option value="sand">Sand</option>
+                <option value="linne">Linne</option>
+            </select>
+
+            <label for="image">Bildadress</label>
+            <input type="url" id="image">
+
+            <label for="description">Beskrivning</label>
+            <textarea id="description" rows="3" required></textarea>
+
+            <button type="submit">Spara tjänst</button>
+
+            <button type="reset">Rensa formulär</button>
+
+        </form>
+
+    </section>
+
+    <!-- Kundvagn -->
+    <section class="container cart">
+
+        <h2>Kundvagn</h2>
+
+        <ul id="cartList">
+            <li>Kundvagnen är tom.</li>
+        </ul>
+
+        <p>
+            Totalt:
+            <span id="carTotal">0 kr</span>
+        </p>
+
+        <button id="clearCart" type="button">
+            Töm kundvagn
+        </button>
+
+    </section>
+
+    <!-- Meddelanderuta -->
+    <div
+        id="message"
+        class="container alert d-none"
+        role="status"
+        aria-live="polite">
+    </div>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JavaScript -->
+    <script type="module" src="js/main.js"></script>
+
+</body>
+</html>
